@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\ProfileForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|solutionrelative:Project6\\ProfileForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\MainForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|solutionrelative:Project6\\MainForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\TasksForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|solutionrelative:Project6\\TasksForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\ProductionForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|solutionrelative:Project6\\ProductionForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\MaterialsForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|solutionrelative:Project6\\MaterialsForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\CreateOrderForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|solutionrelative:Project6\\CreateOrderForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\ArchiveForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|solutionrelative:Project6\\ArchiveForm.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\Program.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4EA29B4D-FFDF-3D1A-F39C-DC42F105824E}|Project6\\Project6.vcxproj|solutionrelative:Project6\\Program.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cpp",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\Program.cpp",
+              "RelativeDocumentMoniker": "Project6\\Program.cpp",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\Program.cpp",
+              "RelativeToolTip": "Project6\\Program.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-02T09:09:47.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProfileForm.h",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\ProfileForm.h",
+              "RelativeDocumentMoniker": "Project6\\ProfileForm.h",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\ProfileForm.h*",
+              "RelativeToolTip": "Project6\\ProfileForm.h*",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:03:04.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TasksForm.h",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\TasksForm.h",
+              "RelativeDocumentMoniker": "Project6\\TasksForm.h",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\TasksForm.h",
+              "RelativeToolTip": "Project6\\TasksForm.h",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAkwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:02:50.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ArchiveForm.h",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\ArchiveForm.h",
+              "RelativeDocumentMoniker": "Project6\\ArchiveForm.h",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\ArchiveForm.h",
+              "RelativeToolTip": "Project6\\ArchiveForm.h",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAIwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:02:33.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductionForm.h",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\ProductionForm.h",
+              "RelativeDocumentMoniker": "Project6\\ProductionForm.h",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\ProductionForm.h",
+              "RelativeToolTip": "Project6\\ProductionForm.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:02:15.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MaterialsForm.h",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\MaterialsForm.h",
+              "RelativeDocumentMoniker": "Project6\\MaterialsForm.h",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\MaterialsForm.h",
+              "RelativeToolTip": "Project6\\MaterialsForm.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:02:00.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateOrderForm.h",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\CreateOrderForm.h",
+              "RelativeDocumentMoniker": "Project6\\CreateOrderForm.h",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\CreateOrderForm.h",
+              "RelativeToolTip": "Project6\\CreateOrderForm.h",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:01:42.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.h",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\MainForm.h",
+              "RelativeDocumentMoniker": "Project6\\MainForm.h",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\Downloads\\FurnitureApp\\Project6\\MainForm.h",
+              "RelativeToolTip": "Project6\\MainForm.h",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAswJ8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-02T09:01:00.042Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
